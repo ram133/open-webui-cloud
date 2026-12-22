@@ -42,7 +42,7 @@ def send_sales_message(token, chat_id, bot_info):
         "inline_keyboard": [
             [
                 {"text": "🛍️ Visit Digital Vault Store", "web_app": {"url": "https://ram133.github.io/open-webui-cloud/store.html"}},
-                {"text": "💳 Book Hourly Work", "url": "https://www.ray.services/work/index.php"}
+                {"text": "💳 Book Hourly Work", "url": "work/index.php"}
             ],
             [
                 {"text": "🚀 Launch Web App", "web_app": {"url": bot_info["url"]}},

@@ -5,7 +5,7 @@ url = "http://localhost:8787/"
 payload = {
     "item": "Code Generator Pass",
     "price": "671 Coins",
-    "customer": "coder_client@ray.services",
+    "customer": "coder_client@",
     "input_data": "Write a script to monitor disk space"
 }
 

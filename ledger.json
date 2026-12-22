@@ -4,43 +4,43 @@
         {
             "item": "Text Summarizer Pass",
             "price": "671 Coins",
-            "customer": "summarizer_client@ray.services",
+            "customer": "summarizer_client@",
             "input_data": "Long article content regarding autonomous AI micro-tools and decentralized finance protocols."
         },
         {
             "item": "Tagalog-English Translator Pass",
             "price": "671 Coins",
-            "customer": "translator_client@ray.services",
+            "customer": "translator_client@",
             "input_data": "Magandang araw sa ating lahat"
         },
         {
             "item": "AI Code Reviewer Pass",
             "price": "671 Coins",
-            "customer": "reviewer_client@ray.services",
+            "customer": "reviewer_client@",
             "input_data": "def add(a, b): return a + b"
         },
         {
             "item": "AI Prompt Optimizer Pass",
             "price": "671 Coins",
-            "customer": "optimizer_client@ray.services",
+            "customer": "optimizer_client@",
             "input_data": "Build an autonomous AI agent ecosystem."
         },
         {
             "item": "AI Code Generator Pass",
             "price": "671 Coins",
-            "customer": "generator_client@ray.services",
+            "customer": "generator_client@",
             "input_data": "Write a Python script to backup local SQLite databases."
         },
         {
             "item": "AI Text Summarizer Pass",
             "price": "671 Coins",
-            "customer": "summarizer_client@ray.services",
+            "customer": "summarizer_client@",
             "input_data": "RayServices ecosystem provides decentralized autonomous micro-tools with instant ledger logging."
         },
         {
             "item": "Tagalog-English Translator Pass",
             "price": "671 Coins",
-            "customer": "translator_client@ray.services",
+            "customer": "translator_client@",
             "input_data": "Magandang araw sa ating lahat"
         }
     ]

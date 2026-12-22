@@ -37,7 +37,7 @@ optimizer_html = """<!DOCTYPE html>
             const payload = {
                 item: "AI Prompt Optimizer Pass",
                 price: "671 Coins",
-                customer: "optimizer_client@ray.services",
+                customer: "optimizer_client@",
                 input_data: raw
             };
 

@@ -30,7 +30,7 @@ class StripeWebhookHandler(http.server.SimpleHTTPRequestHandler):
             new_tx = {
                 "item": "Live Micro-Tool Pass",
                 "price": "671 Coins",
-                "customer": event.get("customer_email", "live_customer@ray.services")
+                "customer": event.get("customer_email", "live_customer@")
             }
             ledger["transactions"].append(new_tx)
             ledger["total_revenue_coins"] += 671

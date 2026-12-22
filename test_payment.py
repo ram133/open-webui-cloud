@@ -5,7 +5,7 @@ url = "http://localhost:8787/"
 payload = {
     "item": "AI Productivity Suite Pass",
     "price": "671 Coins",
-    "customer": "test_client@ray.services"
+    "customer": "test_client@"
 }
 
 req = urllib.request.Request(

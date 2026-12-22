@@ -45,7 +45,7 @@ reviewer_html = """<!DOCTYPE html>
                     body: JSON.stringify({
                         item: "AI Code Reviewer Pass",
                         price: "671 Coins",
-                        customer: "reviewer_client@ray.services",
+                        customer: "reviewer_client@",
                         input_data: code
                     })
                 });

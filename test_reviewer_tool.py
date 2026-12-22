@@ -5,7 +5,7 @@ url = "http://localhost:8787/"
 payload = {
     "item": "AI Code Reviewer Pass",
     "price": "671 Coins",
-    "customer": "reviewer_client@ray.services",
+    "customer": "reviewer_client@",
     "input_data": "def add(a, b): return a + b"
 }
 

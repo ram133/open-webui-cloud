@@ -37,7 +37,7 @@ summarizer_html = """<!DOCTYPE html>
             const payload = {
                 item: "AI Text Summarizer Pass",
                 price: "671 Coins",
-                customer: "summarizer_client@ray.services",
+                customer: "summarizer_client@",
                 input_data: raw
             };
 

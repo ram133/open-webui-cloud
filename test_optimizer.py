@@ -5,7 +5,7 @@ url = "http://localhost:8787/"
 payload = {
     "item": "AI Prompt Optimizer Pass",
     "price": "671 Coins",
-    "customer": "optimizer_client@ray.services",
+    "customer": "optimizer_client@",
     "input_data": "Write a python script to scrape a website"
 }
 

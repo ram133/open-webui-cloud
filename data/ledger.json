@@ -4,24 +4,24 @@
         {
             "item": "AI Productivity Suite Pass",
             "price": "671 Coins",
-            "customer": "test_client@ray.services"
+            "customer": "test_client@"
         },
         {
             "item": "AI Prompt Optimizer Pass",
             "price": "671 Coins",
-            "customer": "optimizer_client@ray.services",
+            "customer": "optimizer_client@",
             "input_data": "Write a python script to scrape a website"
         },
         {
             "item": "Code Generator Pass",
             "price": "671 Coins",
-            "customer": "coder_client@ray.services",
+            "customer": "coder_client@",
             "input_data": "Write a script to monitor disk space"
         },
         {
             "item": "Text Summarizer Pass",
             "price": "671 Coins",
-            "customer": "summarizer_client@ray.services",
+            "customer": "summarizer_client@",
             "input_data": "Long article content regarding autonomous AI micro-tools and decentralized finance protocols."
         }
     ]

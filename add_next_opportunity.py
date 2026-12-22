@@ -39,7 +39,7 @@ tool_html = """<!DOCTYPE html>
             const payload = {
                 item: "Tagalog-English Translator Pass",
                 price: "671 Coins",
-                customer: "translator_client@ray.services",
+                customer: "translator_client@",
                 input_data: raw
             };
 

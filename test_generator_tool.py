@@ -5,7 +5,7 @@ url = "http://localhost:8787/"
 payload = {
     "item": "AI Code Generator Pass",
     "price": "671 Coins",
-    "customer": "generator_client@ray.services",
+    "customer": "generator_client@",
     "input_data": "Write a Python script to backup local SQLite databases."
 }
 
