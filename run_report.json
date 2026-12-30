@@ -1,22 +1,11 @@
 {
-  "timestamp": "2026-12-30T02:47:16.938047Z",
+  "timestamp": "2026-12-30T09:55:54.105303Z",
   "activity": {
     "TEXCOOLBot": [],
     "Ray2FB Bot": [],
-    "0724 Bot": [
-      {
-        "bot": "0724 Bot",
-        "chat_id": "7372546657",
-        "success": false
-      },
-      {
-        "bot": "0724 Bot",
-        "chat_id": "-1004352321063",
-        "success": false
-      }
-    ],
+    "0724 Bot": [],
     "RayoR": []
   },
-  "total_interactions": 2,
+  "total_interactions": 0,
   "total_unique_leads": 4
 }
